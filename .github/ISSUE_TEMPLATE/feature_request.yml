@@ -1,0 +1,47 @@
+name: Feature Request
+description: Suggest a new feature or improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a feature. Please describe what you'd like to see.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: "What problem does this solve? What are you trying to accomplish?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: "How do you envision this working?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: "Have you tried other approaches or workarounds?"
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Core Engine
+        - WebUI
+        - Mobile App
+        - API
+        - AI Investigation
+        - Gates (Telegram/WhatsApp/Mobile)
+        - Inventory
+        - Other
+    validations:
+      required: true
